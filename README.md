@@ -46,5 +46,3 @@
 </picture>
 
 ---
-
-> *Tips: Ganti link kontak di bagian **Contact** dengan alamat/username Anda sendiri. Untuk mengaktifkan animasi ular (**Play**), jalankan workflow `Generate Snake` di tab **Actions**.*
