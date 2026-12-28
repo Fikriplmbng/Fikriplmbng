@@ -1,0 +1,43 @@
+<svg width="960" height="240" viewBox="0 0 960 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFA000"/>
+      <stop offset="50%" stop-color="#FFB300"/>
+      <stop offset="100%" stop-color="#FF8F00"/>
+    </linearGradient>
+    <pattern id="circuit" width="120" height="120" patternUnits="userSpaceOnUse">
+      <path d="M10 0V30L30 50H70L90 30V0" stroke="#FFD54F" stroke-width="2.5" stroke-opacity="0.55" fill="none"/>
+      <path d="M0 70H25L45 90V120" stroke="#FFE082" stroke-width="2.5" stroke-opacity="0.5" fill="none"/>
+      <path d="M120 70H95L75 90V120" stroke="#FFD54F" stroke-width="2.5" stroke-opacity="0.45" fill="none"/>
+      <path d="M30 20H55L65 30" stroke="#FFF8E1" stroke-width="2" stroke-opacity="0.35" fill="none"/>
+      <path d="M60 120V100L80 80H100" stroke="#FFE082" stroke-width="2" stroke-opacity="0.45" fill="none"/>
+      <circle cx="30" cy="20" r="4" fill="#FFF8E1" fill-opacity="0.55"/>
+      <circle cx="65" cy="30" r="3.5" fill="#FFE082" fill-opacity="0.7"/>
+      <circle cx="45" cy="90" r="4" fill="#FFD54F" fill-opacity="0.65"/>
+      <circle cx="100" cy="80" r="4" fill="#FFF8E1" fill-opacity="0.55"/>
+      <circle cx="90" cy="30" r="3.5" fill="#FFE082" fill-opacity="0.7"/>
+      <circle cx="10" cy="70" r="3.5" fill="#FFD54F" fill-opacity="0.65"/>
+    </pattern>
+  </defs>
+
+  <rect x="4" y="4" width="952" height="232" rx="18" fill="url(#bg)" stroke="#FFFFFF" stroke-width="5"/>
+  <rect x="6" y="6" width="948" height="228" rx="16" fill="url(#circuit)"/>
+
+  <!-- Title & Subtitle -->
+  <text x="48" y="122" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="600" fill="#111827" letter-spacing="-0.5">
+    Muhammad Fikri Palembang
+  </text>
+  <text x="50" y="162" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#1F2937" opacity="0.9">
+    Info - 4 | 24100
+  </text>
+
+  <!-- Terminal Icon (Right) -->
+  <g transform="translate(765, 52)">
+    <rect x="0" y="0" width="132" height="122" rx="22" fill="#1E232A" stroke="#374151" stroke-width="3"/>
+    <circle cx="24" cy="22" r="5" fill="#EF4444"/>
+    <circle cx="42" cy="22" r="5" fill="#F59E0B"/>
+    <circle cx="60" cy="22" r="5" fill="#22C55E"/>
+    <path d="M28 52L56 72L28 92" stroke="#F8FAFC" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="66" y1="92" x2="100" y2="92" stroke="#F8FAFC" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>
